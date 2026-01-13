@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        .list {
+            width: 800px;
+            height: auto;
+            margin: 30px auto;
+            background-color: darkorange;
+            border-radius: 25px;
+            padding: 20px;
+        }
+        .list > ul {
+            text-align: center;
+            color: aliceblue;
+            list-style: none;
+        }
+        .block__button {
+            width: 1150px;
+            margin: 50px auto;
+            display: flex;
+            justify-content: space-between;
+        }
+        .block__button > button {
+            width: 250px;
+            height: 50px;
+            background-color: rgb(32, 32, 32);
+            color: aliceblue;
+            border-radius: 10px;
+            cursor: pointer;
+            padding: 10px;
+            list-style: none;
+        }
+        .block__button > button:hover {
+            background-color: rgb(173, 147, 0);
+            border: 1px solid black;
+            box-shadow: 1px 1px 2px 2px rgb(78, 78, 78);
+            transition: 0.5s;
+        }
+        .my_Button{
+            width: 350px;
+            height: 50px;
+            margin: 10% auto;
+        }
+        #myButton {
+            width: 350px;
+            height: 50px;
+            background-color: rgb(0, 0, 0);
+            color: rgb(255, 0, 0);
+            border-radius: 10px;
+            cursor: pointer;
+            padding: 10px;
+            font-size: 21px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="list">
+    <ul id="my_List">
+        <li id="li_1">Первый пункт списка</li>
+        <li id="li_2">Второй пункт списка</li>
+        <li id="li_3">Третий пункт списка</li>
+    </ul>
+</div>
+
+
+
+<div id="my_Div" class="block__button">
+    <button id="addingEnd" onclick="addingElementEnd()">Добавляет элемент в конец списка</button>
+    <button id="addingStart" onclick="addingElementStart()">Добавляет элемент в начало списка</button>
+    <button id="deletingStart" onclick="deletingElementStart()">Удалить элемент в начале списка</button>
+    <button id="deletingEnd" onclick="deletingElementEnd()">Удалить элемент в конце списка</button>
+</div>
+    
+<div class="my_Button">
+    <button id="myButton" onclick="destroyBtn()">кнопка самоуничтожение</button>
+</div>
+    
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
